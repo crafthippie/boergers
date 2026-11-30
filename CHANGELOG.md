@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.4.1](https://github.com/crafthippie/boergers/compare/v3.4.0...v3.4.1) (2026-11-30)
+
+### Dependencies
+
+* **mise:** update dependency prek to v0.5.12 ([#188](https://github.com/crafthippie/boergers/issues/188)) ([83c50c4](https://github.com/crafthippie/boergers/commit/83c50c46f0b50c6ae94fa3a0d8f4d929dbaff749))
+* **patch:** pin quay.io/crafthippie/boergers docker tag to 1d073ac ([#186](https://github.com/crafthippie/boergers/issues/186)) ([241c0b8](https://github.com/crafthippie/boergers/commit/241c0b87809e8038e8e2929df064372df3387376))
+* **patch:** update ghcr.io/dockhippie/minecraft-vanilla:1.20.1 docker digest to 097b301 ([#187](https://github.com/crafthippie/boergers/issues/187)) ([977617c](https://github.com/crafthippie/boergers/commit/977617c247c5317a9724f19acd3c6fb222c4451a))
+
 ## [3.4.0](https://github.com/crafthippie/boergers/compare/v3.3.9...v3.4.0) (2026-11-23)
 
 ### Features
