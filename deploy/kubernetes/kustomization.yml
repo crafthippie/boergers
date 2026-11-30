@@ -26,6 +26,6 @@ secretGenerator:
 images:
   - name: minecraft-server
     newName: quay.io/crafthippie/boergers
-    newTag: 3.4.1
+    newTag: 3.4.1@sha256:da11450b788e97e62ea79672d7a940cc00bcb32efff1e38040ad55bec6dd9626
 
 ...
