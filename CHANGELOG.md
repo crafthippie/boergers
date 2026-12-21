@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.4.4](https://github.com/crafthippie/boergers/compare/v3.4.3...v3.4.4) (2026-12-21)
+
+### Dependencies
+
+* **mise:** update dependency hugo to v0.172.4 ([#201](https://github.com/crafthippie/boergers/issues/201)) ([7ee4c32](https://github.com/crafthippie/boergers/commit/7ee4c327fb9973dd4c7029398c0394fc15018eb3))
+* **mise:** update dependency prek to v0.6.2 ([#202](https://github.com/crafthippie/boergers/issues/202)) ([667468a](https://github.com/crafthippie/boergers/commit/667468af61eee8e831eb9af828062e9df1b237b9))
+* **patch:** pin quay.io/crafthippie/boergers docker tag to 0b3358d ([#200](https://github.com/crafthippie/boergers/issues/200)) ([4b86c6e](https://github.com/crafthippie/boergers/commit/4b86c6e94cf63e9bdbade5e35da2b9e0ed9fd842))
+
 ## [3.4.3](https://github.com/crafthippie/boergers/compare/v3.4.2...v3.4.3) (2026-12-15)
 
 ### Dependencies
