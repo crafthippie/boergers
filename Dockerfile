@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/minecraft-vanilla:1.20.1@sha256:097b301467ad8db9ff006768fe26ba1881bf412cbeb81659b16024b5c2f95be6
+FROM ghcr.io/dockhippie/minecraft-vanilla:1.20.1@sha256:4f6629054b071fa75b08996b6e103be70ede1a7938013c79dca9c43fce706291
 
 EXPOSE 25565 25575 8123
 
