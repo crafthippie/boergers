@@ -1,5 +1,15 @@
 # Changelog
 
+## [3.4.5](https://github.com/crafthippie/boergers/compare/v3.4.4...v3.4.5) (2026-12-28)
+
+### Dependencies
+
+* **mise:** update dependency hugo to v0.173.0 ([#204](https://github.com/crafthippie/boergers/issues/204)) ([af4ae51](https://github.com/crafthippie/boergers/commit/af4ae519356b31eb1ee68d69f41ca440f274d4a2))
+* **mise:** update dependency hugo to v0.173.1 ([#205](https://github.com/crafthippie/boergers/issues/205)) ([19cb83a](https://github.com/crafthippie/boergers/commit/19cb83a823752955df0d9daaf53e117c7aae769f))
+* **mise:** update dependency hugo to v0.173.2 ([#207](https://github.com/crafthippie/boergers/issues/207)) ([042998d](https://github.com/crafthippie/boergers/commit/042998d7de6870f5c0cd96a7e7ea2419a90f19ec))
+* **patch:** pin quay.io/crafthippie/boergers docker tag to bab431f ([#203](https://github.com/crafthippie/boergers/issues/203)) ([a858e20](https://github.com/crafthippie/boergers/commit/a858e20c0e5c12aa0ba183b9002f3ab218f9f7d8))
+* **patch:** update ghcr.io/dockhippie/minecraft-vanilla:1.20.1 docker digest to 4f66290 ([#206](https://github.com/crafthippie/boergers/issues/206)) ([5da70df](https://github.com/crafthippie/boergers/commit/5da70dfde9b1d48eb400dae4ea8cf881937d06bf))
+
 ## [3.4.4](https://github.com/crafthippie/boergers/compare/v3.4.3...v3.4.4) (2026-12-21)
 
 ### Dependencies
